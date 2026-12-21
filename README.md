@@ -1,1 +1,1 @@
-diff -u elf-check/old/package/src/otel/logger.js elf-check/new/package/src/otel/logger.js | head -n 120
+grep -ni "patch_console\|initotellogging\|exporter_endpoint\|epaas_env" elf-check/old/package/dist/cjs/index.cjs | head -n 40
