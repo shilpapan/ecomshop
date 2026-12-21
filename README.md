@@ -1,1 +1,1 @@
-grep -n -i "initotel\|usage\|OTEL_\|EPAAS\|env\|example" node_modules/elf_otel_sdk/README.md | head -n 60
+grep -rn "OTEL_PATCH_CONSOLE\|initOtelLogging\|OTEL_EXPORTER_ENDPOINT\|EPAAS_ENV" elf-check/old/package/src | head -n 40
